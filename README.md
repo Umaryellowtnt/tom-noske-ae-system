@@ -21,6 +21,7 @@
 | `docs/СКИЛЛЫ ДЛЯ КАЧЕСТВА.md` | Внешние скиллы (motionmaxxing, reanimate, cinetic, WhisperX, librosa) и что из них взято |
 | `templates/TOM TEMPLATES.aep` | 11 готовых композиций-шаблонов 1080×1920 |
 | `templates/tom_templates_build.jsx` | Тот же набор шаблонов кодом: собирается в любом проекте |
+| `templates/notes-iphone/` | UI-шаблон «Заметки iPhone» (реф 04/n027): список печатается по буквам под речь. Есть .aep, JSX-сборщик с конфигом, фон и его генератор |
 | `templates/tom_eases.jsx` | Изинги по покадровым замерам профессиональных роликов, одной функцией |
 | `skills/` | Скиллы для Claude Code: система Тома и рисованная графика (whiteboard) |
 | `scripts/UmarbekScript/` | Скрипт текстовых анимаций для AE (по слову, по букве, fade, bounce) |
