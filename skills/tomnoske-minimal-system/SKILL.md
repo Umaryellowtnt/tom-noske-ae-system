@@ -5,10 +5,10 @@ description: Монтаж говорящей головы в After Effects в м
 
 # Tom Noske минимализм
 
-`REPO` — папка, куда склонирован репозиторий `tom-noske-ae-system`. Укажи свой путь, например `~/tom-noske-ae-system`.
+`REPO` = `__REPO__` (путь подставляет `install.sh`). Сначала прочитай `REPO/START — ДЛЯ CLAUDE.md`.
 
 1. Прочитай целиком `REPO/СИСТЕМА МИНИМАЛИЗМ.md` и следуй ему.
 2. Перед работой прочитай `REPO/docs/журнал.md`. После работы допиши туда правки и использованные рефы.
 3. Как повторять реф кодом и проверять себя: `REPO/docs/ПОВТОРЕНИЕ АНИМАЦИЙ ЧЕРЕЗ КОД.md`.
-4. Шаблоны: `REPO/templates/TOM TEMPLATES.aep`, `tom_templates_build.jsx`, изинги `tom_eases.jsx`. Запуск JSX: `osascript -e 'tell application "Adobe After Effects 2026" to DoScriptFile "<путь>"'`.
+4. Шаблоны: `REPO/templates/TOM TEMPLATES.aep`, `tom_templates_build.jsx`, изинги `tom_eases.jsx`. Запуск JSX: `python3 REPO/claude-montage/tools/ae.py run <путь>.jsx` (сам находит открытый AE).
 5. Сначала сториборд кадрами, сборка в AE только после «ок». Рендер только по просьбе.
