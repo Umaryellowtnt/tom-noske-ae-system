@@ -26,6 +26,7 @@ description: Монтаж любого проекта в After Effects + Premier
 | `words.py голос.m4a [--script txt]` | слова с таймингами, вырезка пауз (≤0.35 с) и дублей (остаётся последний) → `words_cut.json`, `voice_cut.wav` |
 | `frames.py info/cuts/sheet/grab/compare` | эталон: fps, склейки, контакт-лист; сравнение эталон ↔ наш |
 | `intake.py init/check/run <папка>` | структура заказа / чек-лист / полный разбор → `<папка>/_claude/РАЗБОР.md` |
+| `used.py check/add/from-ae/list` | реестр повторов: какой реф или футаж уже стоял в каком ролике; `from-ae "Комп" "ролик" --add` записывает все футажи композиции |
 | `build.py plan.json [--check 0,2,4 \| --every 2]` | план → build.jsx → сборка в AE → кадры `check/` + `check/sheet.jpg` |
 
 Библиотека AE: `$CM/ae/lib/montage.jsx` (`M.*`) + `$CM/ae/lib/plan.jsx` (`M.buildPlan(E)`). Замеры стиля пользователя — в шапке montage.jsx и в `$CM/ГАЙД.md` → «Твой стиль в цифрах». Если нужен приём, которого нет в плане, пиши свой JSX в `extra_jsx` (есть `M`, `comp`) или новый метод в montage.jsx.
