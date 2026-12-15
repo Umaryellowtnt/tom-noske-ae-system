@@ -31,7 +31,13 @@ PY
   ok "$name"
 done
 
-echo "2. Python-пакеты"
+echo "2. Личные файлы в ~/.claude/tom-noske (правки живут здесь, не в репозитории)"
+P="$HOME/.claude/tom-noske"; mkdir -p "$P"
+[ -e "$P/журнал.md" ] || { cp "$REPO/docs/журнал.md" "$P/журнал.md"; ok "создан журнал.md"; }
+[ -e "$P/мои правила.md" ] || { printf '# Мои правила стиля\n\nЗдесь мои постоянные правила. Они важнее СИСТЕМА МИНИМАЛИЗМ.md.\nПример: «Шрифт везде Inter Bold», «Засечки не использовать».\n\n' > "$P/мои правила.md"; ok "создан мои правила.md"; }
+ok "$P"
+
+echo "3. Python-пакеты"
 if command -v python3 >/dev/null; then
   PKGS="pillow av"
   [ "${1:-}" = "--whisper" ] && PKGS="$PKGS faster-whisper"
@@ -40,7 +46,7 @@ else
   warn "нет python3: поставь Xcode Command Line Tools (xcode-select --install)"
 fi
 
-echo "3. Проверка"
+echo "4. Проверка"
 AE="$(ls -d /Applications/Adobe\ After\ Effects* 2>/dev/null | tail -1)"
 [ -n "$AE" ] && ok "$(basename "$AE")" || warn "After Effects не найден в /Applications"
 command -v ffmpeg >/dev/null && ok "ffmpeg" || warn "нет ffmpeg (нужен только для нарезки рефов): brew install ffmpeg"
